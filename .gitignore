@@ -1,0 +1,16 @@
+# Binaries & build artifacts
+/monitor
+*.exe
+*.out
+
+# Local runtime state & secrets
+state.json
+state.json.tmp
+history.jsonl
+.env
+config.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
